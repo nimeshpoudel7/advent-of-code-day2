@@ -1,0 +1,38 @@
+{
+  "name": "advent-of-code-2024-day2",
+  "version": "1.0.0",
+  "description": "Advent of Code 2024 - Day 2: Red-Nosed Reports solution in TypeScript",
+  "main": "advent-of-code-2024-day2.ts",
+  "scripts": {
+    "start": "ts-node advent-of-code-2024-day2.ts",
+    "test": "jest",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts"
+  },
+  "keywords": [
+    "advent-of-code",
+    "typescript",
+    "algorithms",
+    "coding-challenge"
+  ],
+  "author": {
+    "name": "Nimesh Poudel",
+    "email": "nimeshpoudel04@gmail.com",
+    "location": "Edmonton, Alberta, Canada"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.50.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
